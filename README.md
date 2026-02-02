@@ -24,7 +24,7 @@ A local, RAG-powered AI chatbot designed for education. This tutor uses the **So
    ollama pull llama3.2
 
 
-   <img width="1440" height="900" alt="Screenshot 2026-02-02 at 22 24 49" src="https://github.com/user-attachments/assets/684e007f-0943-417c-9522-3352174e848a" />
+<img width="1440" height="900" alt="Screenshot 2026-02-02 at 22 24 49" src="https://github.com/user-attachments/assets/684e007f-0943-417c-9522-3352174e848a" />
 
 <img width="1440" height="900" alt="Screenshot 2026-02-02 at 22 26 08" src="https://github.com/user-attachments/assets/91776eb0-e967-483d-bf3c-7fc539342f82" />
 
